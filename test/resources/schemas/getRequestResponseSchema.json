@@ -1,0 +1,146 @@
+{
+  "title": "get request response schema",
+  "type": "object",
+  "required": ["success", "message", "data"],
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "id",
+        "status",
+        "version",
+        "user_id",
+        "manager_id",
+        "insurance_amount",
+        "insurance_period",
+        "insurance_period_unit",
+        "created_at",
+        "updated_at",
+        "holder",
+        "beneficiaries"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer"
+        },
+        "parent_id": {
+          "type": ["integer", "null"]
+        },
+        "status": {
+          "type": "integer"
+        },
+        "version": {
+          "type": "integer"
+        },
+        "user_id": {
+          "type": "integer"
+        },
+        "manager_id": {
+          "type": "integer"
+        },
+        "insurance_amount": {
+          "type": ["number", "string"]
+        },
+        "insurance_period": {
+          "type": "integer"
+        },
+        "insurance_period_unit": {
+          "type": "integer"
+        },
+        "premium": {
+          "type": ["number", "string"]
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        },
+
+        "holder": {
+          "type": "object",
+          "required": ["id", "first_name", "last_name", "iin"],
+          "properties": {
+            "id": {
+              "type": "integer"
+            },
+            "first_name": {
+              "type": "string"
+            },
+            "last_name": {
+              "type": "string"
+            },
+            "middle_name": {
+              "type": ["string", "null"]
+            },
+            "iin": {
+              "type": "string"
+            }
+          }
+        },
+
+        "beneficiaries": {
+          "type": "array",
+          "items": [
+            {
+              "required": [
+                "id",
+                "first_name",
+                "last_name",
+                "iin"
+              ],
+              "properties": {
+                "id": {
+                  "type": "integer"
+                },
+                "first_name": {
+                  "type": "string"
+                },
+                "last_name": {
+                  "type": "string"
+                },
+                "middle_name": {
+                  "type": [
+                    "string",
+                    "null"
+                  ]
+                },
+                "iin": {
+                  "type": "string"
+                }
+              }
+            }
+          ]
+        },
+
+        "clients": {
+          "type": "array"
+        },
+        "risks": {
+          "type": "array"
+        },
+        "insurance_objects": {
+          "type": "array"
+        },
+        "documents": {
+          "type": "array"
+        },
+        "questionnaire_answers": {
+          "type": "array"
+        },
+        "managers_bonuses": {
+          "type": "array"
+        },
+        "bonuses": {
+          "type": ["object", "null"]
+        }
+      }
+    }
+  }
+}

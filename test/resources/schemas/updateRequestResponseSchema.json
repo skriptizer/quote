@@ -1,0 +1,79 @@
+{
+  "title": "update request response schema",
+  "type": "object",
+  "required": ["success", "data"],
+  "additionalProperties": true,
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "id",
+        "status",
+        "user_id",
+        "manager_id",
+        "agent_id",
+        "insurance_amount",
+        "premium",
+        "created_at",
+        "updated_at"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "status": {
+          "type": "number"
+        },
+        "user_id": {
+          "type": "number"
+        },
+        "manager_id": {
+          "type": "number"
+        },
+        "agent_id": {
+          "type": "number"
+        },
+
+        "insurance_amount": {
+          "type": ["number", "string"]
+        },
+        "premium": {
+          "type": ["number", "string"]
+        },
+
+        "insurance_period": {
+          "type": "number"
+        },
+        "insurance_period_unit": {
+          "type": "number"
+        },
+
+        "decision_making_level": {
+          "type": "number"
+        },
+
+        "reinsurance_required": {
+          "type": "boolean"
+        },
+
+        "have_reinsurance": {
+          "type": ["boolean", "null"]
+        },
+
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

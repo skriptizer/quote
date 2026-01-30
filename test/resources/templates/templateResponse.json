@@ -1,0 +1,69 @@
+{
+    "crlrValue":{
+        "success": true,
+        "message": "CR LR получено успешно!"
+    },
+    "createRequest": {
+        "success": true,
+        "message": "Заявка успешно сохранена!"
+    },
+    "getRequest": {
+        "success": true
+    },
+    "updateRequest": {
+        "success": true,
+        "message": "Заявка успешно обновлена!"
+    },
+    "rejectRequest": {
+        "success": true,
+        "message": "Заявка отклонена!"
+    },
+    "reviewRequest": {
+        "success": true,
+        "message": "Заявка успешно передана на рассмотрение!"
+    },
+    "saveRequest": {
+        "success": true,
+        "message": "Заявка успешно сохранена!"
+    },
+    "calculatePremium": {
+        "success": true,
+        "message": "Премия успешно рассчитана!"
+    },
+    "uploadDocument": {
+        "success": true
+    },
+    "deleteDocument": {
+        "success": true
+    },
+    "getIsuranceTypes": {
+        "success": true,
+        "message": "Данные успешно получены"
+    },
+    "setRevisionRequest": {
+        "success": true,
+        "message": "Заявка успешно передана на доработку!"
+    },
+    "approveRequest": {
+        "success": true,
+        "message": "Заявка успешно одобрена!"
+    },
+    "setToOnes": {
+        "success": true,
+        "message": "Котировка успешно отправлена в 1С!"
+    },
+    "setPolicy": {
+        "success": true,
+        "message": "Договор успешно выписан!"
+    },
+    "setPolicyTWB": {
+        "status": 1
+    },
+    "setCancellationTWB": {
+        "status": 1
+    },
+    "startSetPolicyWaiting": {
+        "status": 1,
+        "message": "Success"
+    }
+}

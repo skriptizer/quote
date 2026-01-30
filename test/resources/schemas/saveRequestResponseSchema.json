@@ -1,0 +1,127 @@
+{
+  "title": "save request response schema",
+  "type": "object",
+  "required": ["success", "data"],
+  "additionalProperties": true,
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent_id",
+        "version",
+        "status",
+        "user_id",
+        "manager_id",
+        "insurance_amount",
+        "premium",
+        "created_at",
+        "updated_at"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "parent_id": {
+          "type": "number"
+        },
+        "version": {
+          "type": "number"
+        },
+        "status": {
+          "type": "number"
+        },
+
+        "user_id": {
+          "type": "number"
+        },
+        "manager_id": {
+          "type": "number"
+        },
+        "agent_id": {
+          "type": ["number", "null"]
+        },
+
+        "insurance_amount": {
+          "type": ["number", "string"]
+        },
+        "premium": {
+          "type": ["number", "string"]
+        },
+
+        "insurance_period": {
+          "type": "number"
+        },
+        "insurance_period_unit": {
+          "type": "number"
+        },
+
+        "decision_making_level": {
+          "type": "number"
+        },
+
+        "reinsurance_required": {
+          "type": ["boolean", "number"]
+        },
+
+        "affiliation": {
+          "type": ["boolean", "number"]
+        },
+        "intersection": {
+          "type": ["boolean", "number"]
+        },
+
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        },
+
+        "holder": {
+          "$ref": "#/definitions/clientLite"
+        },
+
+        "clients": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/definitions/clientLite"
+          }
+        }
+      }
+    }
+  },
+
+  "definitions": {
+    "clientLite": {
+      "type": "object",
+      "required": ["id", "iin", "last_name", "first_name", "phone"],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "iin": {
+          "type": "string"
+        },
+        "last_name": {
+          "type": "string"
+        },
+        "first_name": {
+          "type": "string"
+        },
+        "phone": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

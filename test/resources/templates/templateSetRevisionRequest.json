@@ -1,0 +1,36 @@
+{
+    "agent_commission": 10,
+    "product_id": 10,
+    "risk_ids": [
+        99,
+        99,
+        99
+    ],
+    "insurance_group_id": 9,
+    "reinsurance_required": false,
+    "comment_under": "testtesttest",
+    "comment_object": "testtesttest",
+    "rvd_percent": 99,
+    "validity_period": 99,
+    "insurance_period": 9,
+    "insurance_period_unit": 9,
+    "with_loss_history": false,
+    "loss_history_comment": "testtesttest",
+    "insurance_objects": [
+        {
+            "id": 99,
+            "franchise": {
+                "loss_percent": 9.99,
+                "min_loss": 99,
+                "max_loss": 99,
+                "damage_percent": 99.99,
+                "min_damage": 999,
+                "max_damage": 99,
+                "tariff": 9.99,
+                "insurance_territory_id": 99,
+                "insurance_payment_condition_id": 99,
+                "cost_type_id": 9
+            }
+        }
+    ]
+}

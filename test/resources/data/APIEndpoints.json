@@ -1,0 +1,51 @@
+{
+    "auth": {
+        "login": "test",
+        "testUsers": "test"
+    },
+    "ones": {
+        "callMethod": "test/test/test/test/test-test"
+    },
+    "TWB": {
+        "getListByName": "test?test=test&test=test&test=",
+        "getQuotationByNumber": "test?test=",
+        "startSetPolicyWaiting": "test",
+        "getPolicy": "test",
+        "setPolicy": "test",
+        "setCancellation": "test"
+    },
+    "ESBD": {
+        "callMethod": "test/test/test-test"
+    },
+    "kasko": {
+        "quotesSetPolicy": "test/test/test/test-test"
+    },
+    "dictionary": {
+        "servers": "test/test/test/99",
+        "verifyBool": "test/test/test/test",
+        "getChannelDetails": "test/dictesttionary/test-test",
+        "testClients": "test/test/test-test",
+        "testCars": "test/test/test-test"
+    },
+    "quote": {
+        "calculatePremium": "test/test/test",
+        "getCrLrValue": "test/test/test-test",
+        "createRequest": "test/test/test/test",
+        "getRequest": "test/test/test/{id}",
+        "setReview": "test/test/test/test/{id}",
+        "updateQuote": "test/test/test/test/{test}",
+        "saveQuote": "test/test/test/test/{id}",
+        "rejectRequest": "test/test/test/test/{id}",
+        "uploadDocument": "test/test/test/test/{id}",
+        "getDocument": "test/test/test/test/{id}",
+        "deleteDocument": "test/test/test/test/{id}",
+        "setRevision": "test/test/test/test/{id}",
+        "approveRequest": "test/test/test/test/{id}",
+        "setToOnes":"test/test/test/test/{id}",
+        "parseFileData":"test/test/test/test/{id}"
+    },
+    "client": {
+        "getClient": "test/test/test/test/{id}",
+        "setClient":"test/test/test/test/{id}"
+    }
+}

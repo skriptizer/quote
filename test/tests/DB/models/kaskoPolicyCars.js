@@ -1,0 +1,37 @@
+const { DataTypes } = require('sequelize');
+const { BaseModel } = require('@amanat-qa/utils-backend');
+
+module.exports = (sequelize) => sequelize.define(
+  'PolicyCar',
+  {
+    ...BaseModel.attributes,
+    policy_id: { type: DataTypes.BIGINT, allowNull: false },
+    tariff_id: { type: DataTypes.BIGINT.UNSIGNED, allowNull: true },
+    vehicle_type_id: { type: DataTypes.INTEGER.UNSIGNED, allowNull: true },
+    transport_type_id_esbd: { type: DataTypes.INTEGER.UNSIGNED, allowNull: true },
+    mark: { type: DataTypes.STRING(255), allowNull: true },
+    model: { type: DataTypes.STRING(255), allowNull: true },
+    born: { type: DataTypes.INTEGER, allowNull: true },
+    number: { type: DataTypes.STRING(255), allowNull: true },
+    kolesa_avg_price: { type: DataTypes.INTEGER, allowNull: true },
+    insurance_sum: { type: DataTypes.BIGINT, allowNull: true },
+    basic_premium: { type: DataTypes.DOUBLE(13, 2), allowNull: true },
+    premium: { type: DataTypes.BIGINT, allowNull: true },
+    tf_id_esbd: { type: DataTypes.BIGINT, allowNull: true },
+    verify_type_id: { type: DataTypes.INTEGER, allowNull: true },
+    color: { type: DataTypes.STRING(255), allowNull: true },
+    engine_number: { type: DataTypes.STRING(255), allowNull: true },
+    engine_volume: { type: DataTypes.STRING(255), allowNull: true },
+    passport_date: { type: DataTypes.STRING(255), allowNull: true },
+    passport_number: { type: DataTypes.STRING(255), allowNull: true },
+    registration_region_id: { type: DataTypes.INTEGER, allowNull: true },
+    vin: { type: DataTypes.STRING(255), allowNull: false },
+    mark_id: { type: DataTypes.INTEGER, allowNull: true },
+    model_id: { type: DataTypes.INTEGER, allowNull: true },
+    cost: { type: DataTypes.INTEGER, allowNull: true },
+    is_bu: { type: DataTypes.TINYINT, allowNull: false, defaultValue: 0 },
+    additional_list: { type: DataTypes.STRING(255), allowNull: true },
+    additional_sum: { type: DataTypes.INTEGER, allowNull: true },
+  },
+  BaseModel.getOptions({ tableName: 'policy_cars', withSoftDelete: false }),
+);

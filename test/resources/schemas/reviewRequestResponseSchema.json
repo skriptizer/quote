@@ -1,0 +1,170 @@
+{
+  "title": "review request response schema",
+  "type": "object",
+  "required": [
+    "success",
+    "data",
+    "message"
+  ],
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent_id",
+        "version",
+        "status",
+        "user_id",
+        "manager_id",
+        "insurance_type_id",
+        "insurance_amount",
+        "created_at",
+        "updated_at"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "parent_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "original_id": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "version": {
+          "type": "number"
+        },
+        "status": {
+          "type": "number"
+        },
+        "user_id": {
+          "type": "number"
+        },
+        "manager_id": {
+          "type": "number"
+        },
+        "author_id": {
+          "type": "number"
+        },
+        "insurance_type_id": {
+          "type": "number"
+        },
+        "product_id": {
+          "type": "number"
+        },
+        "insurance_amount": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "premium": {
+          "type": [
+            "number",
+            "string"
+          ]
+        },
+        "insurance_period": {
+          "type": "number"
+        },
+        "insurance_period_unit": {
+          "type": "number"
+        },
+        "intersection": {
+          "type": [
+            "number",
+            "boolean"
+          ]
+        },
+        "affiliation": {
+          "type": [
+            "number",
+            "boolean"
+          ]
+        },
+        "reinsurance_required": {
+          "type": [
+            "number",
+            "boolean"
+          ]
+        },
+        "checked_by_risk_manager": {
+          "type": [
+            "number",
+            "boolean"
+          ]
+        },
+        "decision_making_level": {
+          "type": "number"
+        },
+        "requested_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        },
+        "holder": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "beneficiaries": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "clients": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "risks": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "insurance_objects": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "documents": {
+          "type": [
+            "array",
+            "null"
+          ]
+        },
+        "comments": {
+          "type": [
+            "object",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}

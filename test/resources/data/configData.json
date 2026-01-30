@@ -1,0 +1,21 @@
+{
+  "parallel": false,
+  "getPolicyTWB": true,
+  "setPolicyWaitingTWB": false,
+  "hiddenLogBodies": true,
+  "verification": false,
+  "resetClients": true,
+  "timezone": "Asia/Aqtau",
+  "environment": "localhost",
+  "allureCommandlineArgs": [
+    "generate",
+    "./test/artifacts/allure-results",
+    "--clean",
+    "-o",
+    "./test/artifacts/allure-report"
+  ],
+  "servers": "test",
+  "passed": "---------------------------PASSED--------------------------",
+  "failed": "---------------------------FAILED--------------------------",
+  "testOGPOClaim": false
+}

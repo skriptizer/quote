@@ -1,0 +1,114 @@
+{
+  "title": "reject request response schema",
+  "type": "object",
+  "required": ["success", "data", "message"],
+  "properties": {
+    "success": {
+      "type": "boolean"
+    },
+    "message": {
+      "type": "string"
+    },
+    "data": {
+      "type": "object",
+      "required": [
+        "id",
+        "parent_id",
+        "version",
+        "status",
+        "user_id",
+        "manager_id",
+        "insurance_type_id",
+        "created_at",
+        "updated_at"
+      ],
+      "additionalProperties": true,
+      "properties": {
+        "id": {
+          "type": "number"
+        },
+        "parent_id": {
+          "type": ["number", "null"]
+        },
+        "version": {
+          "type": "number"
+        },
+        "status": {
+          "type": "number"
+        },
+        "user_id": {
+          "type": "number"
+        },
+        "manager_id": {
+          "type": "number"
+        },
+        "insurance_type_id": {
+          "type": "number"
+        },
+
+        "agent_id": {
+          "type": ["number", "null"]
+        },
+        "under_id": {
+          "type": ["number", "null"]
+        },
+
+        "insurance_amount": {
+          "type": ["number", "string"]
+        },
+        "premium": {
+          "type": ["number", "string"]
+        },
+
+        "insurance_period": {
+          "type": "number"
+        },
+        "insurance_period_unit": {
+          "type": "number"
+        },
+
+        "intersection": {
+          "type": ["boolean", "number"]
+        },
+        "affiliation": {
+          "type": ["boolean", "number"]
+        },
+
+        "reinsurance_required": {
+          "type": ["boolean", "number"]
+        },
+        "checked_by_risk_manager": {
+          "type": ["boolean", "number"]
+        },
+
+        "decision_making_level": {
+          "type": "number"
+        },
+
+        "date_board_submit": {
+          "type": ["string", "null"]
+        },
+        "date_board_submit_auto_update": {
+          "type": ["boolean", "number", "null"]
+        },
+
+        "requested_at": {
+          "type": "string"
+        },
+        "cancelled_at": {
+          "type": ["string", "null"]
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "updated_at": {
+          "type": "string"
+        },
+
+        "comments": {
+          "type": ["object", "null"]
+        }
+      }
+    }
+  }
+}
